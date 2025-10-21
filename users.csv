@@ -1,0 +1,5 @@
+Username;Password;DisplayName;Email;Groups;Quota
+mmueller;Passwort123!;Max Mustermann;max.mustermann@example.com;Mitarbeiter,Entwicklung;10 GB
+sschmidt;Sicher456#;Sarah Schmidt;sarah.schmidt@example.com;Mitarbeiter,Marketing;5 GB
+tbecker;Geheim789$;Tom Becker;tom.becker@example.com;Mitarbeiter,Verwaltung;20 GB
+jkeller;Test2024!;Julia Keller;julia.keller@example.com;Mitarbeiter;unlimited
